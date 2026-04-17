@@ -1,0 +1,12 @@
+langchain
+langchain-community
+pypdf
+unstructured
+tiktoken
+
+pandas
+openpyxl
+
+fastapi
+uvicorn
+python-multipart
